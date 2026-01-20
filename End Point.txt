@@ -1,0 +1,51 @@
+- Create Wood /wood
+{
+  "code": "K001",
+  "name": "Kayu Jati",
+  "type": "Keras",
+  "unit": "Batang"
+}
+
+- Get All wood //wood
+
+- Get Wood By Id /wood/:id
+
+- Update Wood /wood/:id
+
+- Delete Wood /wood/:id
+
+==== TRANSAKSI====
+
+- Kayu Masuk /wood-in
+
+{
+  "code": "K001",
+  "qty": 10,
+  "note": "Pembelian supplier A"
+}
+
+- Kayu Keluar /wood-out
+
+{
+  "code": "K001",
+  "qty": 5,
+  "note": "Proyek meja"
+}
+
+- Kayu Rusak /wood-damage
+
+{
+  "code": "K001",
+  "qty": 2,
+  "note": "Dimakan rayap"
+}
+
+
+===== HISTORY TRANSAKSI =====  
+
+- Get All Transaksi /wood-transactions
+
+
+- Get Kwitansi / Nota Transaksi /wood-transactions/:transactionCode
+
+- 
